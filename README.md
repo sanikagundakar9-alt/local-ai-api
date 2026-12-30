@@ -1,6 +1,3 @@
-Ha ghe tuza **purn updated `README.md`** eka copy-paste message madhe. Yamadhe **CRUD API**, **`POST /ai/ask`**, **`GET /ai/history`**, **SQLite persistence**, **Ollama (`llama3.2:1b`)**, **`systemd` service**, **problems faced**, ani **5 screenshots** sagal kahi EWB guide nusar add kelay:
-
-```markdown
 # Local AI-Powered CRUD API
 
 A local AI-powered Notes CRUD and AI Q&A API built with **FastAPI**, **SQLite**, and **Ollama (`llama3.2:1b`)**, deployed as a Linux **`systemd` service** inside WSL2 (Ubuntu).
