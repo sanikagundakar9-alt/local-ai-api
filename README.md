@@ -142,9 +142,3 @@ GitHub: [@sanikagundakar9-alt](https://www.google.com/search?q=https://github.co
 Repository: [https://github.com/sanikagundakar9-alt/local-ai-api](https://www.google.com/search?q=https://github.com/sanikagundakar9-alt/local-ai-api)
 
 ```
-
-Ha `README.md` madhe paste karun `Ctrl + S` ne save kar, ani GitHub var push karaycha asel tar terminal madhe fakt hi command run kar:
-```bash
-git add README.md && git commit -m "Update README.md with complete EWB documentation" && git push
-
-```
