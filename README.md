@@ -122,11 +122,16 @@ sudo journalctl -u local-ai-api -n 20 --no-pager
 
 All verification screenshots are saved in the `screenshots/` folder:
 
-1. **Screenshot 1:** Ollama model (`llama3.2:1b`) and successful AI response
-2. **Screenshot 2:** Swagger UI (`/docs`) showing CRUD endpoints
-3. **Screenshot 3:** `POST /ai/ask` response and `GET /ai/history` showing saved Q&A
-4. **Screenshot 4:** `systemd` service status (`active (running)` and enabled) after restart
-5. **Screenshot 5:** `journalctl` logs showing API requests
+1. **<img width="1109" height="366" alt="image" src="https://github.com/user-attachments/assets/d0dedb75-2dcb-4094-9a24-636313b1982d" />
+** Ollama model (`llama3.2:1b`) and successful AI response
+2. **<img width="1886" height="910" alt="image" src="https://github.com/user-attachments/assets/678bc59a-ec80-4eb1-8cf2-7f02604fa24b" />
+** Swagger UI (`/docs`) showing CRUD endpoints
+3. **<img width="1908" height="963" alt="image" src="https://github.com/user-attachments/assets/dca4404f-44a9-4f9e-953a-0bfb43402d0e" />
+:** `POST /ai/ask` response and `GET /ai/history` showing saved Q&A
+4. **<img width="1096" height="369" alt="image" src="https://github.com/user-attachments/assets/b0678787-37f1-484f-bb57-5e79527e50ec" />
+** `systemd` service status (`active (running)` and enabled) after restart
+5. **<img width="1094" height="607" alt="image" src="https://github.com/user-attachments/assets/b56e5932-fa3a-4215-a2da-e7288a9a52d1" />
+** `journalctl` logs showing API requests
 
 ## 👩‍💻 Author
 
